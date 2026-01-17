@@ -19,9 +19,6 @@ This repository includes everything needed to analyze customer churn, from the d
 - [Power BI Visuals](#power-bi-visuals)
 - [Key Findings](#key-findings)
 - [References](#references)
-- [Usage Instructions](#usage-instructions)
-- [Running the Project](#Running-the-Project)
-- [Deployment Steps](#Deployment-Steps)
 
 ---
 
@@ -123,8 +120,4 @@ Explore interactive Power BI visualizations designed to enhance data exploration
 
 
 
-
-### Connect With Me 
-
-**[![LinkedIn](https://img.shields.io/badge/LinkedIn-Viraj%20Bhutada-blue?logo=linkedin)](https://www.linkedin.com/in/ankitgahnoliya/) [![GitHub](https://img.shields.io/badge/GitHub-Viraj%20Bhutada-2b3137?logo=github)](https://github.com/Ankitgopi)**
 
