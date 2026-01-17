@@ -19,6 +19,7 @@ This repository includes everything needed to analyze customer churn, from the d
 - [Power BI Visuals](#power-bi-visuals)
 - [Key Findings](#key-findings)
 - [References](#references)
+- [Contact](#contact)
 
 ---
 
@@ -119,5 +120,17 @@ Explore interactive Power BI visualizations designed to enhance data exploration
 - [Churn Prevention Strategies](https://www.profitwell.com/customer-churn/churn-prevention)
 
 
+---
+
+## Contact 📧
+
+For any queries or feedback, feel free to reach out:
+
+- **Name**: Ankit Gopi Gahnoliya
+- **Email**: ankitg4402@gmail.com
 
 
+## 🔗 Links
+ 
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankitgahnoliya/)  
+[![github](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankitgopi/)
